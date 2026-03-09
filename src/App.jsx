@@ -1,13 +1,14 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import React from 'react'
+import Nav from './components/Nav'
+import Header from './components/Header'
+import KeyCapabilities from './components/KeyCapabilities'
 
-function App() {
-  const [count, setCount] = useState(0)
-
+const App = () => {
   return (
     <>
+      <Nav />
+      <Header />
+      <KeyCapabilities/>
     </>
   )
 }
